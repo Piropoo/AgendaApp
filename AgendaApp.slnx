@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AgendaApp.Api/AgendaApp.Api.csproj" />
+    <Project Path="src/AgendaApp.Domain/AgendaApp.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgendaApp.Domain.Tests/AgendaApp.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
